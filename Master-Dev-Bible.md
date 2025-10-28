@@ -87,4 +87,57 @@ Furthermore, certain mutations will give certain passive buffs, for example gold
 
 The map itself will be somewhat midsize, with a decent amount to explore for new players, when players enter a new biome they'll get a little UI at the top telling them the region they entered, and a slight atmospheric & lighting change. Different biomes will spawn different rocks. Rocks will spawn based on preset, attachments placed around the map. And the integer of which allows rock spawning should be slightly random like 1 rock every 1 to 30s. with the more rocks on the map causing more to spawn slower and slower, until it reaches the upper limit and no more rocks spawn. This system should be dynamic, meaning it should scale off of players in the server, & attachments in the game. this will make updating and adding regions seamless, as the script should dynamically just see how many attachments are in the game, and spawn rocks based on that.
 
+here's a list of more features necessary:
 
+Players will have a complex, easily scalable index system which:
+Shows silhouettes for undiscovered creatures.
+Tracks first discoverer (“First Found By ___”) for leaderboard potential.
+Allows filters: by biome, mutation, weight class, rarity, discovery date.
+Could later integrate seasonal collections (“Autumn Critter Set”).
+
+Leaderboards: “Most Rocks Flipped,” “Rarest Creature Found,” “Top Terrarium Value.”
+
+Titles / Badges: e.g., “Stone Turner,” “Mutation Master.”
+Collection Mastery: upgrading Index pages grants “prestige” bonuses.
+Achievements: small dopamine hits for micro-milestones (X rocks flipped, Y rare finds).
+Seasonal Pass (future): layered on top of XP with cosmetics.
+
+There will likely be pets cosmetics so, that should also be integrated in the systems flow, for example a attachment on every pet's head labeled HatAccessory etc.
+
+Daily Rocks (personal)
+Server Event (weather-based)
+Global Event (scheduled content patch)
+
+🔹 8. Creature Personalities & AI Archetypes
+
+All creatures currently just “flee.” Conceptually, but we may add behavior archetypes:
+Flee (worms, lizards)
+Hide (burrowers that dive after a few seconds)
+Hop (erratic movement pattern)
+Chase (rare aggressive types)
+Teleport / Blink (mythic or mutated ones)
+
+0. Terrarium Depth & Endgame Loop
+This could become your “late game housing sim” pillar.
+Conceptual expansions:
+Terrarium Energy / Ecology: pets generate income, but overpopulation lowers happiness → passive balancing.
+Creature Interactions: certain species play/fight; unique animations.
+Decor synergy: item sets that buff nearby pets or visuals.
+Visitors Leave Gifts: small random coin or pebble drop when another player visits.
+Expand to Regions: multiple terrariums per biome eventually (scalable).
+
+Toggle for low-VFX mode.
+Optional “hold to flip” for players who can’t spam click.
+Clean readable UI font sizes.
+
+design commandments:
+
+Every system must accept new content by adding data, not rewriting code.
+
+No hard-coded numbers; use Config modules.
+
+No UI flow that can’t be duplicated for new content types.
+
+Every player-visible system must have space for monetization or cosmetic expansion later.
+
+Every player-generated object (pet, trade, terrarium) must be traceable by unique ID.
